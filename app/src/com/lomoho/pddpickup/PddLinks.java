@@ -19,7 +19,7 @@ public final class PddLinks {
     public static final String URI_CODE =
             "pinduoduo://com.xunmeng.pinduoduo/mdkd/package?tab=ID_CODE&entry_source=11";
 
-    /** 取快递页（待取件包裹列表；必须显式带 tab=PACKAGE，否则从身份码页切不回来——拼多多对已打开的页面不重置标签，2026-11-22 实测验证） */
+    /** 取快递页（待取件包裹列表；必须显式带 tab=PACKAGE，否则从身份码页切不回来——拼多多对已打开的页面不重置标签） */
     public static final String URI_PACKAGES =
             "pinduoduo://com.xunmeng.pinduoduo/mdkd/package?tab=PACKAGE&entry_source=11";
 
